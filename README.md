@@ -34,7 +34,7 @@ I develop and contribute to open-source numerical tools, mostly in Python, for e
 <tr>
 <td width="31%" valign="top">
 <h3><a href="https://github.com/gdsfactory/gsim">gsim</a></h3>
-<img alt="" src="https://img.shields.io/static/v1?label=&message=contributor&color=2088FF&style=for-the-badge&logo=github&labelColor=555555&logoColor=white">
+<img alt="" src="https://img.shields.io/static/v1?label=&message=maintainer&color=2EA043&style=for-the-badge&logo=github&labelColor=555555&logoColor=white">
 <br><br>
 <b>Methods:</b> Finite element and FDTD workflows, meshing, benchmarking<br>
 <b>Physics:</b> Electromagnetics for photonics and RF devices<br>
@@ -44,7 +44,7 @@ I develop and contribute to open-source numerical tools, mostly in Python, for e
 <a href="https://github.com/gdsfactory/gsim"><img alt="gsim" src="https://opengraph.githubassets.com/1/gdsfactory/gsim" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Electromagnetic simulation for photonics and electronics. I contribute to its solver workflows, benchmarks and documentation.
+Electromagnetic simulation for photonics and electronics. I maintain it, with work on its solver workflows, benchmarks and documentation.
 </td>
 </tr>
 </table>
