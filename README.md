@@ -82,7 +82,9 @@ Electromagnetic simulation for photonics and electronics. I contribute to its so
 <a href="https://github.com/scikit-rf/scikit-rf"><img alt="scikit-rf" src="https://opengraph.githubassets.com/1/scikit-rf/scikit-rf" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-RF and microwave engineering in Python: network analysis, calibration and circuit modelling.
+RF and microwave engineering in Python: network analysis, calibration and circuit modelling.<br><br>
+<i>"This is a high quality PR with an interesting approach."</i><br>
+<sub>— maintainer review of <a href="https://github.com/scikit-rf/scikit-rf/pull/1482">Modal 2x-thru de-embedding for N coupled lines (#1482)</a></sub>
 </td>
 </tr>
 </table>
