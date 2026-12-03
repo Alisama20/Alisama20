@@ -26,7 +26,7 @@ My work is mainly focused on computational electromagnetics and device simulatio
 
 ## Code
 
-I develop and contribute to open-source numerical tools, mostly in Python, for electromagnetic and photonic simulation.
+I develop and contribute to comertial and open-source numerical tools (mostly in Python, also C++ and Rust) for electromagnetic and photonic simulation.
 
 **Open source contributions**
 
