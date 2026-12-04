@@ -89,6 +89,25 @@ RF and microwave engineering in Python: network analysis, calibration and circui
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="31%" valign="top">
+<h3><a href="https://github.com/gdsfactory/quantum-rf-pdk">QPDK</a></h3>
+<img alt="" src="https://img.shields.io/static/v1?label=&message=contributor&color=2088FF&style=for-the-badge&logo=github&labelColor=555555&logoColor=white">
+<br><br>
+<b>Methods:</b> Finite element driven and capacitance simulations, compact models<br>
+<b>Physics:</b> Superconducting quantum circuits, CPW resonators and couplers<br>
+<b>Tools:</b> Python, gdsfactory, Palace
+</td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/gdsfactory/quantum-rf-pdk"><img alt="QPDK" src="https://opengraph.githubassets.com/1/gdsfactory/quantum-rf-pdk" width="100%"></a>
+</td>
+<td width="27%" valign="top">
+Sample PDK for superconducting RF quantum circuits. I contribute simulation notebooks and model fixes.
+</td>
+</tr>
+</table>
+
 **Scientific software.** Solvers I wrote from scratch, validated against analytical or published results.
 
 <table>
