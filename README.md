@@ -30,6 +30,20 @@ I develop and contribute to comertial and open-source numerical tools (mostly in
 
 **Open source contributions**
 
+<a href="https://github.com/gdsfactory/gdsfactory"><img align="right" width="380" alt="gdsfactory" src="assets/opensource/gdsfactory.png"></a>
+
+### gdsfactory
+
+<a href="https://github.com/gdsfactory/gdsfactory"><img alt="" src="https://img.shields.io/static/v1?label=&message=contributor&color=2088FF&style=for-the-badge&logo=github&labelColor=555555&logoColor=white"></a>
+
+*Python library for designing chips (photonics, analog, quantum, MEMS): layout, verification and simulation from code.*
+
+I contribute fixes and documentation, and review pull requests, with a focus on routing, cross-sections and the simulation side.
+
+[github.com/gdsfactory/gdsfactory](https://github.com/gdsfactory/gdsfactory)
+
+<br clear="right">
+
 <table>
 <tr>
 <td width="31%" valign="top">
@@ -41,7 +55,7 @@ I develop and contribute to comertial and open-source numerical tools (mostly in
 <b>Tools:</b> Python, Palace, gdsfactory
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/gdsfactory/gsim"><img alt="gsim" src="https://opengraph.githubassets.com/1/gdsfactory/gsim" width="100%"></a>
+<a href="https://github.com/gdsfactory/gsim"><img alt="gsim" src="assets/opensource/gsim.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
 Electromagnetic simulation for photonics and electronics. I maintain it, with work on its solver workflows, benchmarks and documentation.
@@ -60,7 +74,7 @@ Electromagnetic simulation for photonics and electronics. I maintain it, with wo
 <b>Tools:</b> C++, MFEM, PETSc
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/awslabs/palace"><img alt="Palace" src="https://opengraph.githubassets.com/1/awslabs/palace" width="100%"></a>
+<a href="https://github.com/awslabs/palace"><img alt="Palace" src="assets/opensource/palace.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
 3D finite element solver for computational electromagnetics. I contribute fixes and improvements upstream.
@@ -79,7 +93,7 @@ Electromagnetic simulation for photonics and electronics. I maintain it, with wo
 <b>Tools:</b> Python, NumPy
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/scikit-rf/scikit-rf"><img alt="scikit-rf" src="https://opengraph.githubassets.com/1/scikit-rf/scikit-rf" width="100%"></a>
+<a href="https://github.com/scikit-rf/scikit-rf"><img alt="scikit-rf" src="assets/opensource/scikit-rf.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
 RF and microwave engineering in Python: network analysis, calibration and circuit modelling.<br><br>
@@ -100,10 +114,29 @@ RF and microwave engineering in Python: network analysis, calibration and circui
 <b>Tools:</b> Python, gdsfactory, Palace
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/gdsfactory/quantum-rf-pdk"><img alt="QPDK" src="https://opengraph.githubassets.com/1/gdsfactory/quantum-rf-pdk" width="100%"></a>
+<a href="https://github.com/gdsfactory/quantum-rf-pdk"><img alt="QPDK" src="assets/opensource/qpdk.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
 Sample PDK for superconducting RF quantum circuits. I contribute simulation notebooks and model fixes.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="31%" valign="top">
+<h3><a href="https://github.com/gdsfactory/meow">meow</a></h3>
+<img alt="" src="https://img.shields.io/static/v1?label=&message=user&color=8f8f8f&style=for-the-badge&logo=github&labelColor=555555&logoColor=white">
+<br><br>
+<b>Methods:</b> Eigenmode expansion, mode matching, S-matrix cascades<br>
+<b>Physics:</b> Integrated photonics: couplers, MMIs, tapers<br>
+<b>Tools:</b> Python, JAX
+</td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/gdsfactory/meow"><img alt="meow" src="assets/opensource/meow.png" width="100%"></a>
+</td>
+<td width="27%" valign="top">
+Eigenmode expansion solver for photonics. I benchmark it against commercial EME and 3D FDTD.
 </td>
 </tr>
 </table>
