@@ -106,6 +106,25 @@ RF and microwave engineering in Python: network analysis, calibration and circui
 <table>
 <tr>
 <td width="31%" valign="top">
+<h3><a href="https://github.com/devsim/devsim">DEVSIM</a></h3>
+<img alt="" src="https://img.shields.io/static/v1?label=&message=contributor&color=2088FF&style=for-the-badge&logo=github&labelColor=555555&logoColor=white">
+<br><br>
+<b>Methods:</b> Finite volume drift-diffusion, DC, small-signal and transient analysis<br>
+<b>Physics:</b> Semiconductor device physics (TCAD)<br>
+<b>Tools:</b> C++, Python
+</td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/devsim/devsim"><img alt="DEVSIM" src="assets/opensource/devsim.png" width="100%"></a>
+</td>
+<td width="27%" valign="top">
+TCAD semiconductor device simulator. I contributed the loading of the scipy-openblas32 math library, released in 2.13.1.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="31%" valign="top">
 <h3><a href="https://github.com/gdsfactory/quantum-rf-pdk">QPDK</a></h3>
 <img alt="" src="https://img.shields.io/static/v1?label=&message=contributor&color=2088FF&style=for-the-badge&logo=github&labelColor=555555&logoColor=white">
 <br><br>
