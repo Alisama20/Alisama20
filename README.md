@@ -239,7 +239,7 @@ Method of Moments (EFIE and MFIE) for EM scattering by PEC cylinders and spheres
 <a href="https://github.com/Alisama20/fdtdpml"><img alt="A Luneburg lens turns the wave of a wire into a beam" src="https://raw.githubusercontent.com/Alisama20/fdtdpml/main/docs/images/lens.gif" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-FDTD in one and two dimensions, with absorbing layers whose reflection is known before the simulation.
+FDTD in one, two and three dimensions, with absorbing layers whose reflection is known before the simulation.
 </td>
 </tr>
 </table>
