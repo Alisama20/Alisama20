@@ -170,7 +170,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/FDTD-PML-Absorbing-Boundary-Conditions">FDTD with PML</a><br>
 <a href="https://github.com/Alisama20/Chebyshev-Spectral-Galerkin-Method-for-the-Helmholtz-Equation-Theory-and-Implementation">Chebyshev spectral Helmholtz</a><br>
 <a href="https://github.com/Alisama20/Collisionless-Plasma-Vlasov-Maxwell">Vlasov-Maxwell plasma</a><br>
-<a href="https://github.com/Alisama20/Crank-Nicolson-solution-of-the-time-dependent-Schrodinger-equation">Crank-Nicolson Schrodinger</a><br>
+<a href="https://github.com/Alisama20/qcranknicolson">qcranknicolson: quantum scattering and tunnelling</a><br>
 <a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: Schrodinger and Gross-Pitaevskii solver</a>
 </td>
 <td valign="top">
@@ -361,7 +361,7 @@ Quantum transport in nanostructures: self-consistent Schrodinger-Poisson solver 
 <details>
 <summary>More projects</summary>
 
-- [Crank-Nicolson-solution-of-the-time-dependent-Schrodinger-equation](https://github.com/Alisama20/Crank-Nicolson-solution-of-the-time-dependent-Schrodinger-equation): Crank-Nicolson solver for the 1D time-dependent Schrodinger equation.
+- [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for quantum scattering and tunnelling in one dimension.
 - [Verlet-algorithm-applied-to-molecular-and-planetary-dynamics](https://github.com/Alisama20/Verlet-algorithm-applied-to-molecular-and-planetary-dynamics): Velocity-Verlet N-body integrator for planetary and molecular dynamics.
 - [Earth-Moon-Spacecraft-or-Meteorite-restricted-three-body-problem](https://github.com/Alisama20/Earth-Moon-Spacecraft-or-Meteorite-restricted-three-body-problem): Restricted three-body problem in the Earth-Moon system.
 - [Ising-Model-Monte-Carlo](https://github.com/Alisama20/Ising-Model-Monte-Carlo): Monte Carlo simulation of the 2D Ising model.
