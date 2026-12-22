@@ -171,7 +171,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/Chebyshev-Spectral-Galerkin-Method-for-the-Helmholtz-Equation-Theory-and-Implementation">Chebyshev spectral Helmholtz</a><br>
 <a href="https://github.com/Alisama20/Collisionless-Plasma-Vlasov-Maxwell">Vlasov-Maxwell plasma</a><br>
 <a href="https://github.com/Alisama20/Crank-Nicolson-solution-of-the-time-dependent-Schrodinger-equation">Crank-Nicolson Schrodinger</a><br>
-<a href="https://github.com/Alisama20/splitstep">splitstep: Schrodinger and Gross-Pitaevskii solver</a>
+<a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: Schrodinger and Gross-Pitaevskii solver</a>
 </td>
 <td valign="top">
 <a href="https://github.com/Alisama20/MOSFET-TCAD-Sentaurus">MOSFET TCAD (Sentaurus)</a><br>
@@ -368,7 +368,7 @@ Quantum transport in nanostructures: self-consistent Schrodinger-Poisson solver 
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
 - [Path-Integral-Monte-Carlo](https://github.com/Alisama20/Path-Integral-Monte-Carlo): Lattice path integral Monte Carlo: oscillators and double-well instantons.
 - [Critical-and-Cooperative-Phenomena-Simulations](https://github.com/Alisama20/Critical-and-Cooperative-Phenomena-Simulations): Critical phenomena: KPZ universality, scaling collapse, wetting.
-- [splitstep](https://github.com/Alisama20/splitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
+- [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
 - [Stochastic-Evolutionary-Game-Theory](https://github.com/Alisama20/Stochastic-Evolutionary-Game-Theory): Evolutionary dynamics in finite populations: fixation probabilities.
 - [Complex-Networks-Dynamics](https://github.com/Alisama20/Complex-Networks-Dynamics): Dynamics on neural, social and ecological networks.
 
