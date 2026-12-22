@@ -167,7 +167,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <td valign="top">
 <a href="https://alisama20.github.io/#tfm">MSc thesis: time-domain electromagnetics</a><br>
 <a href="https://github.com/Alisama20/MoM-electromagnetic-scattering">Method of Moments scattering</a><br>
-<a href="https://github.com/Alisama20/FDTD-PML-Absorbing-Boundary-Conditions">FDTD with PML</a><br>
+<a href="https://github.com/Alisama20/fdtdpml">fdtdpml: electromagnetic waves with absorbing layers</a><br>
 <a href="https://github.com/Alisama20/Chebyshev-Spectral-Galerkin-Method-for-the-Helmholtz-Equation-Theory-and-Implementation">Chebyshev spectral Helmholtz</a><br>
 <a href="https://github.com/Alisama20/Collisionless-Plasma-Vlasov-Maxwell">Vlasov-Maxwell plasma</a><br>
 <a href="https://github.com/Alisama20/qcranknicolson">qcranknicolson: quantum scattering and tunnelling</a><br>
@@ -228,18 +228,18 @@ Method of Moments (EFIE and MFIE) for EM scattering by PEC cylinders and spheres
 <table>
 <tr>
 <td width="31%" valign="top">
-<h3><a href="https://github.com/Alisama20/FDTD-PML-Absorbing-Boundary-Conditions">FDTD-PML-Absorbing-Boundary-Conditions</a></h3>
+<h3><a href="https://github.com/Alisama20/fdtdpml">fdtdpml</a></h3>
 <img alt="" src="https://img.shields.io/static/v1?label=&message=python&color=3776AB&style=for-the-badge&logo=python&labelColor=555555&logoColor=white">
 <br><br>
-<b>Methods:</b> FDTD on a Yee grid, polynomially graded PML<br>
+<b>Methods:</b> FDTD on a Yee grid, convolutional PML<br>
 <b>Physics:</b> Wave propagation, absorbing boundaries<br>
-<b>Tools:</b> Python, NumPy, Numba
+<b>Tools:</b> Python, NumPy, SciPy
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/Alisama20/FDTD-PML-Absorbing-Boundary-Conditions"><img alt="FDTD-PML-Absorbing-Boundary-Conditions" src="https://raw.githubusercontent.com/Alisama20/Alisama20/master/assets/pml_right.png" width="100%"></a>
+<a href="https://github.com/Alisama20/fdtdpml"><img alt="A Luneburg lens turns the wave of a wire into a beam" src="https://raw.githubusercontent.com/Alisama20/fdtdpml/main/docs/images/lens.gif" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-FDTD solvers in 1D and 2D with perfectly matched layers; the reflection is checked against the theoretical target.
+FDTD in one and two dimensions, with absorbing layers whose reflection is known before the simulation.
 </td>
 </tr>
 </table>
