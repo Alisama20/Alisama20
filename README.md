@@ -183,7 +183,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 </td>
 <td valign="top">
 <a href="https://github.com/Alisama20/Ising-Model-Monte-Carlo">Ising model Monte Carlo</a><br>
-<a href="https://github.com/Alisama20/Critical-and-Cooperative-Phenomena-Simulations">KPZ critical phenomena</a><br>
+<a href="https://github.com/Alisama20/surfgrowth">surfgrowth: surfaces that grow with noise</a><br>
 <a href="https://github.com/Alisama20/Stochastic-Evolutionary-Game-Theory">Evolutionary game theory</a><br>
 <a href="https://github.com/Alisama20/Complex-Networks-Dynamics">Complex networks dynamics</a><br>
 <a href="https://github.com/Alisama20/verletnbody">verletnbody: molecular dynamics and gravity</a><br>
@@ -367,7 +367,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 - [Ising-Model-Monte-Carlo](https://github.com/Alisama20/Ising-Model-Monte-Carlo): Monte Carlo simulation of the 2D Ising model.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
 - [Path-Integral-Monte-Carlo](https://github.com/Alisama20/Path-Integral-Monte-Carlo): Lattice path integral Monte Carlo: oscillators and double-well instantons.
-- [Critical-and-Cooperative-Phenomena-Simulations](https://github.com/Alisama20/Critical-and-Cooperative-Phenomena-Simulations): Critical phenomena: KPZ universality, scaling collapse, wetting.
+- [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for surfaces that grow with noise: roughness, critical exponents and scaling.
 - [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
 - [Stochastic-Evolutionary-Game-Theory](https://github.com/Alisama20/Stochastic-Evolutionary-Game-Theory): Evolutionary dynamics in finite populations: fixation probabilities.
 - [Complex-Networks-Dynamics](https://github.com/Alisama20/Complex-Networks-Dynamics): Dynamics on neural, social and ecological networks.
