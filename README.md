@@ -168,7 +168,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://alisama20.github.io/#tfm">MSc thesis: time-domain electromagnetics</a><br>
 <a href="https://github.com/Alisama20/MoM-electromagnetic-scattering">Method of Moments scattering</a><br>
 <a href="https://github.com/Alisama20/fdtdpml">fdtdpml: electromagnetic waves with absorbing layers</a><br>
-<a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz: Poisson and Helmholtz equations in a box</a><br>
+<a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz: Poisson, Helmholtz and Schrodinger equations</a><br>
 <a href="https://github.com/Alisama20/Collisionless-Plasma-Vlasov-Maxwell">Vlasov-Maxwell plasma</a><br>
 <a href="https://github.com/Alisama20/qcranknicolson">qcranknicolson: quantum scattering and tunnelling</a><br>
 <a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: Schrodinger and Gross-Pitaevskii solver</a>
@@ -186,7 +186,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/Critical-and-Cooperative-Phenomena-Simulations">KPZ critical phenomena</a><br>
 <a href="https://github.com/Alisama20/Stochastic-Evolutionary-Game-Theory">Evolutionary game theory</a><br>
 <a href="https://github.com/Alisama20/Complex-Networks-Dynamics">Complex networks dynamics</a><br>
-<a href="https://github.com/Alisama20/Verlet-algorithm-applied-to-molecular-and-planetary-dynamics">Verlet N-body dynamics</a><br>
+<a href="https://github.com/Alisama20/verletnbody">verletnbody: molecular dynamics and gravity</a><br>
 <a href="https://github.com/Alisama20/Earth-Moon-Spacecraft-or-Meteorite-restricted-three-body-problem">Earth-Moon three-body problem</a>
 </td>
 </tr>
@@ -277,7 +277,7 @@ Drift-diffusion TCAD of a 180 nm n-channel MOSFET in Sentaurus: I-V curves, para
 <a href="https://github.com/Alisama20/chebhelmholtz"><img alt="Three drops of a reacting substance grow into a labyrinth" src="https://raw.githubusercontent.com/Alisama20/chebhelmholtz/main/docs/images/patterns.gif" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Spectral solver for the Poisson and Helmholtz equations in 1D, 2D and 3D boxes, with errors down to 1e-14.
+Spectral solver for the Poisson, Helmholtz and Schrodinger equations in boxes, discs and cylinders, with errors down to 1e-14.
 </td>
 </tr>
 </table>
@@ -362,7 +362,7 @@ Quantum transport in nanostructures: self-consistent Schrodinger-Poisson solver 
 <summary>More projects</summary>
 
 - [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for quantum scattering and tunnelling in one dimension.
-- [Verlet-algorithm-applied-to-molecular-and-planetary-dynamics](https://github.com/Alisama20/Verlet-algorithm-applied-to-molecular-and-planetary-dynamics): Velocity-Verlet N-body integrator for planetary and molecular dynamics.
+- [verletnbody](https://github.com/Alisama20/verletnbody): Python library for molecular dynamics and gravity with symplectic integrators.
 - [Earth-Moon-Spacecraft-or-Meteorite-restricted-three-body-problem](https://github.com/Alisama20/Earth-Moon-Spacecraft-or-Meteorite-restricted-three-body-problem): Restricted three-body problem in the Earth-Moon system.
 - [Ising-Model-Monte-Carlo](https://github.com/Alisama20/Ising-Model-Monte-Carlo): Monte Carlo simulation of the 2D Ising model.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
