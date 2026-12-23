@@ -168,7 +168,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://alisama20.github.io/#tfm">MSc thesis: time-domain electromagnetics</a><br>
 <a href="https://github.com/Alisama20/MoM-electromagnetic-scattering">Method of Moments scattering</a><br>
 <a href="https://github.com/Alisama20/fdtdpml">fdtdpml: electromagnetic waves with absorbing layers</a><br>
-<a href="https://github.com/Alisama20/Chebyshev-Spectral-Galerkin-Method-for-the-Helmholtz-Equation-Theory-and-Implementation">Chebyshev spectral Helmholtz</a><br>
+<a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz: Poisson and Helmholtz equations in a box</a><br>
 <a href="https://github.com/Alisama20/Collisionless-Plasma-Vlasov-Maxwell">Vlasov-Maxwell plasma</a><br>
 <a href="https://github.com/Alisama20/qcranknicolson">qcranknicolson: quantum scattering and tunnelling</a><br>
 <a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: Schrodinger and Gross-Pitaevskii solver</a>
@@ -266,18 +266,18 @@ Drift-diffusion TCAD of a 180 nm n-channel MOSFET in Sentaurus: I-V curves, para
 <table>
 <tr>
 <td width="31%" valign="top">
-<h3><a href="https://github.com/Alisama20/Chebyshev-Spectral-Galerkin-Method-for-the-Helmholtz-Equation-Theory-and-Implementation">Chebyshev-Spectral-Galerkin-Helmholtz</a></h3>
+<h3><a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz</a></h3>
 <img alt="" src="https://img.shields.io/static/v1?label=&message=python&color=3776AB&style=for-the-badge&logo=python&labelColor=555555&logoColor=white">
 <br><br>
-<b>Methods:</b> Chebyshev spectral-Galerkin, Kronecker-product assembly<br>
-<b>Physics:</b> Helmholtz equation, spectral convergence<br>
+<b>Methods:</b> Chebyshev spectral-Galerkin, direct solver by diagonalisation<br>
+<b>Physics:</b> Poisson and Helmholtz equations, reaction and diffusion, acoustics<br>
 <b>Tools:</b> Python, NumPy, SciPy
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/Alisama20/Chebyshev-Spectral-Galerkin-Method-for-the-Helmholtz-Equation-Theory-and-Implementation"><img alt="Chebyshev-Spectral-Galerkin-Helmholtz" src="https://raw.githubusercontent.com/Alisama20/Chebyshev-Spectral-Galerkin-Method-for-the-Helmholtz-Equation-Theory-and-Implementation/master/figures/convergence.png" width="100%"></a>
+<a href="https://github.com/Alisama20/chebhelmholtz"><img alt="Three drops of a reacting substance grow into a labyrinth" src="https://raw.githubusercontent.com/Alisama20/chebhelmholtz/main/docs/images/patterns.gif" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Chebyshev spectral-Galerkin solver for the 2D Helmholtz equation, with exponential convergence.
+Spectral solver for the Poisson and Helmholtz equations in 1D, 2D and 3D boxes, with errors down to 1e-14.
 </td>
 </tr>
 </table>
