@@ -177,7 +177,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/MOSFET-TCAD-Sentaurus">MOSFET TCAD (Sentaurus)</a><br>
 <a href="https://github.com/Alisama20/MOSFET-1f-Noise-Characterization">MOSFET 1/f noise</a><br>
 <a href="https://github.com/Alisama20/FRAM-Ferroelectric-Memory-Simulation">FRAM ferroelectric memory</a><br>
-<a href="https://github.com/Alisama20/landauerkit">landauerkit: quantum transport</a><br>
+<a href="https://github.com/Alisama20/quansport">quansport: quantum transport</a><br>
 <a href="https://github.com/Alisama20/Path-Integral-Monte-Carlo">Path integral Monte Carlo</a><br>
 <a href="https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons">Diffusion Monte Carlo bosons</a>
 </td>
@@ -342,7 +342,7 @@ MOSFET 1/f noise measured with a spectrum analyzer; oxide trap density from the 
 <table>
 <tr>
 <td width="31%" valign="top">
-<h3><a href="https://github.com/Alisama20/landauerkit">landauerkit</a></h3>
+<h3><a href="https://github.com/Alisama20/quansport">quansport</a></h3>
 <img alt="" src="https://img.shields.io/static/v1?label=&message=python&color=3776AB&style=for-the-badge&logo=python&labelColor=555555&logoColor=white">
 <br><br>
 <b>Methods:</b> Green's functions, adaptive integrals<br>
@@ -350,7 +350,7 @@ MOSFET 1/f noise measured with a spectrum analyzer; oxide trap density from the 
 <b>Tools:</b> Python, NumPy, SciPy
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/Alisama20/landauerkit"><img alt="Electrons that gather in branches after a narrow gap" src="https://raw.githubusercontent.com/Alisama20/landauerkit/main/docs/images/branched_flow.png" width="100%"></a>
+<a href="https://github.com/Alisama20/quansport"><img alt="Electrons that gather in branches after a narrow gap" src="https://raw.githubusercontent.com/Alisama20/quansport/main/docs/images/branched_flow.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
 Python library for quantum transport: transmission, currents, noise and charge of barriers, molecules, two-dimensional gases and graphene.
