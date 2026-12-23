@@ -353,7 +353,7 @@ MOSFET 1/f noise measured with a spectrum analyzer; oxide trap density from the 
 <a href="https://github.com/Alisama20/quansport"><img alt="Electrons that gather in branches after a narrow gap" src="https://raw.githubusercontent.com/Alisama20/quansport/main/docs/images/branched_flow.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Python library for quantum transport: transmission, currents, noise and charge of barriers, molecules, two-dimensional gases and graphene.
+Python library for quantum transport: transmission, currents, noise and charge of barriers, molecules, diodes, two-dimensional gases and graphene.
 </td>
 </tr>
 </table>
