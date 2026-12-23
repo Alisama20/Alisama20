@@ -187,7 +187,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/Stochastic-Evolutionary-Game-Theory">Evolutionary game theory</a><br>
 <a href="https://github.com/Alisama20/Complex-Networks-Dynamics">Complex networks dynamics</a><br>
 <a href="https://github.com/Alisama20/verletnbody">verletnbody: molecular dynamics and gravity</a><br>
-<a href="https://github.com/Alisama20/Earth-Moon-Spacecraft-or-Meteorite-restricted-three-body-problem">Earth-Moon three-body problem</a>
+<a href="https://github.com/Alisama20/threebodykit">threebodykit: orbits of the three-body problem</a>
 </td>
 </tr>
 </table>
@@ -363,7 +363,7 @@ Quantum transport in nanostructures: self-consistent Schrodinger-Poisson solver 
 
 - [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for quantum scattering and tunnelling in one dimension.
 - [verletnbody](https://github.com/Alisama20/verletnbody): Python library for molecular dynamics and gravity with symplectic integrators.
-- [Earth-Moon-Spacecraft-or-Meteorite-restricted-three-body-problem](https://github.com/Alisama20/Earth-Moon-Spacecraft-or-Meteorite-restricted-three-body-problem): Restricted three-body problem in the Earth-Moon system.
+- [threebodykit](https://github.com/Alisama20/threebodykit): Python library for the three-body problem: Lagrange points, periodic orbits and invariant manifolds.
 - [Ising-Model-Monte-Carlo](https://github.com/Alisama20/Ising-Model-Monte-Carlo): Monte Carlo simulation of the 2D Ising model.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
 - [Path-Integral-Monte-Carlo](https://github.com/Alisama20/Path-Integral-Monte-Carlo): Lattice path integral Monte Carlo: oscillators and double-well instantons.
