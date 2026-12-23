@@ -182,7 +182,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons">Diffusion Monte Carlo bosons</a>
 </td>
 <td valign="top">
-<a href="https://github.com/Alisama20/Ising-Model-Monte-Carlo">Ising model Monte Carlo</a><br>
+<a href="https://github.com/Alisama20/magmats">magmats: magnetic materials</a><br>
 <a href="https://github.com/Alisama20/surfgrowth">surfgrowth: surfaces that grow with noise</a><br>
 <a href="https://github.com/Alisama20/Stochastic-Evolutionary-Game-Theory">Evolutionary game theory</a><br>
 <a href="https://github.com/Alisama20/Complex-Networks-Dynamics">Complex networks dynamics</a><br>
@@ -364,7 +364,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 - [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for quantum scattering and tunnelling in one dimension.
 - [verletnbody](https://github.com/Alisama20/verletnbody): Python library for molecular dynamics and gravity with symplectic integrators.
 - [threebodykit](https://github.com/Alisama20/threebodykit): Python library for the three-body problem: Lagrange points, periodic orbits and invariant manifolds.
-- [Ising-Model-Monte-Carlo](https://github.com/Alisama20/Ising-Model-Monte-Carlo): Monte Carlo simulation of the 2D Ising model.
+- [magmats](https://github.com/Alisama20/magmats): Python library for magnetic materials: Curie temperature, magnetization and magnetic cooling from the exchange between atoms.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
 - [Path-Integral-Monte-Carlo](https://github.com/Alisama20/Path-Integral-Monte-Carlo): Lattice path integral Monte Carlo: oscillators and double-well instantons.
 - [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for surfaces that grow with noise: roughness, critical exponents, and fits to images of thin films.
