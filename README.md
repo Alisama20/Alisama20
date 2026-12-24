@@ -258,7 +258,7 @@ FDTD in one, two and three dimensions, with absorbing layers whose reflection is
 <a href="https://github.com/Alisama20/opentcad"><img alt="The electrons in a transistor, and its currents" src="https://raw.githubusercontent.com/Alisama20/opentcad/main/docs/images/overview.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Python library that simulates transistors, diodes and other semiconductor devices in two dimensions. It agrees with another open simulator in six digits.
+Python library that simulates transistors and other semiconductor devices in two dimensions, alone or in a circuit that moves in time. It agrees with another open simulator in six digits.
 </td>
 </tr>
 </table>
