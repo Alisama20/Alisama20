@@ -370,6 +370,6 @@ Python library for quantum transport: transmission, currents, noise and charge o
 - [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for surfaces that grow with noise: roughness, critical exponents, and fits to images of thin films.
 - [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
 - [Stochastic-Evolutionary-Game-Theory](https://github.com/Alisama20/Stochastic-Evolutionary-Game-Theory): Evolutionary dynamics in finite populations: fixation probabilities.
-- [netdyn](https://github.com/Alisama20/netdyn): Python library with PyTorch for epidemics, neurons, opinions, ecosystems and power grids on networks.
+- [netdyn](https://github.com/Alisama20/netdyn): Python library with PyTorch for epidemics, neurons, opinions, ecosystems and power grids on networks. It also finds the links of a network from its signals.
 
 </details>
