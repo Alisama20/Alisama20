@@ -4,7 +4,7 @@ I am a physicist and simulation developer.
 
 ## About me
 
-My work is mainly focused on computational electromagnetics and device simulation, including finite element and FDTD methods, mode solvers, TCAD, RF and microwave lines and numerical validation, for applications in integrated photonics and microwave engineering. I hold an MSc in Physics and Mathematics from the University of Granada (Spain) and work on comertial and open-source simulation tools.
+My work is mainly focused on computational electromagnetics and device simulation, including finite element and FDTD methods, mode solvers, TCAD, RF and microwave lines and numerical validation, for applications in integrated photonics and microwave engineering. I hold an MSc in Physics and Mathematics from the University of Granada (Spain) and work on commercial and open-source simulation tools.
 
 ### Follow me
 
@@ -26,7 +26,7 @@ My work is mainly focused on computational electromagnetics and device simulatio
 
 ## Code
 
-I develop and contribute to comertial and open-source numerical tools (mostly in Python, also C++ and Rust) for electromagnetic and photonic simulation.
+I develop and contribute to commercial and open-source numerical tools (mostly in Python, also C++ and Rust) for electromagnetic and photonic simulation.
 
 **Open source contributions**
 
@@ -174,7 +174,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: Schrodinger and Gross-Pitaevskii solver</a>
 </td>
 <td valign="top">
-<a href="https://github.com/Alisama20/MOSFET-TCAD-Sentaurus">MOSFET TCAD (Sentaurus)</a><br>
+<a href="https://github.com/Alisama20/opentcad">opentcad: transistors and semiconductor devices</a><br>
 <a href="https://github.com/Alisama20/MOSFET-1f-Noise-Characterization">MOSFET 1/f noise</a><br>
 <a href="https://github.com/Alisama20/FRAM-Ferroelectric-Memory-Simulation">FRAM ferroelectric memory</a><br>
 <a href="https://github.com/Alisama20/quansport">quansport: quantum transport</a><br>
@@ -247,18 +247,18 @@ FDTD in one, two and three dimensions, with absorbing layers whose reflection is
 <table>
 <tr>
 <td width="31%" valign="top">
-<h3><a href="https://github.com/Alisama20/MOSFET-TCAD-Sentaurus">MOSFET-TCAD-Sentaurus</a></h3>
+<h3><a href="https://github.com/Alisama20/opentcad">opentcad</a></h3>
 <img alt="" src="https://img.shields.io/static/v1?label=&message=python&color=3776AB&style=for-the-badge&logo=python&labelColor=555555&logoColor=white">
 <br><br>
-<b>Methods:</b> Drift-diffusion TCAD, parameter extraction, work-function optimisation<br>
+<b>Methods:</b> Drift-diffusion with finite volumes, Newton with automatic derivatives<br>
 <b>Physics:</b> Semiconductor device physics, MOSFET<br>
-<b>Tools:</b> Synopsys Sentaurus, Python
+<b>Tools:</b> NumPy, SciPy, PyPI
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/Alisama20/MOSFET-TCAD-Sentaurus"><img alt="MOSFET-TCAD-Sentaurus" src="https://raw.githubusercontent.com/Alisama20/MOSFET-TCAD-Sentaurus/master/figures/fig05_idvd_familia.png" width="100%"></a>
+<a href="https://github.com/Alisama20/opentcad"><img alt="The electrons in a transistor, and its currents" src="https://raw.githubusercontent.com/Alisama20/opentcad/main/docs/images/overview.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Drift-diffusion TCAD of a 180 nm n-channel MOSFET in Sentaurus: I-V curves, parameter extraction and work-function optimisation.
+Python library that simulates transistors, diodes and other semiconductor devices in two dimensions. It agrees with another open simulator in six digits.
 </td>
 </tr>
 </table>
