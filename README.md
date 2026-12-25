@@ -175,7 +175,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 </td>
 <td valign="top">
 <a href="https://github.com/Alisama20/opentcad">opentcad: transistors and semiconductor devices</a><br>
-<a href="https://github.com/Alisama20/MOSFET-1f-Noise-Characterization">MOSFET 1/f noise</a><br>
+<a href="https://github.com/Alisama20/flickernoise">flickernoise: noise of transistors</a><br>
 <a href="https://github.com/Alisama20/FRAM-Ferroelectric-Memory-Simulation">FRAM ferroelectric memory</a><br>
 <a href="https://github.com/Alisama20/quansport">quansport: quantum transport</a><br>
 <a href="https://github.com/Alisama20/Path-Integral-Monte-Carlo">Path integral Monte Carlo</a><br>
@@ -258,7 +258,7 @@ FDTD in one, two and three dimensions, with absorbing layers whose reflection is
 <a href="https://github.com/Alisama20/opentcad"><img alt="The electrons in a transistor, and its currents" src="https://raw.githubusercontent.com/Alisama20/opentcad/main/docs/images/overview.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Python library that simulates transistors and other semiconductor devices in two dimensions, alone or in a circuit that moves in time. It agrees with another open simulator in six digits.
+Python library that simulates transistors and other semiconductor devices in two dimensions, alone or in a circuit that moves in time, and finds their noise. It agrees with another open simulator in six digits.
 </td>
 </tr>
 </table>
@@ -323,18 +323,18 @@ Ferroelectric RAM cell with Landau-Khalatnikov dynamics (HfO2): hysteresis, writ
 <table>
 <tr>
 <td width="31%" valign="top">
-<h3><a href="https://github.com/Alisama20/MOSFET-1f-Noise-Characterization">MOSFET-1f-Noise-Characterization</a></h3>
-<img alt="" src="https://img.shields.io/static/v1?label=&message=measurements&color=8f8f8f&style=for-the-badge&logo=keysight&labelColor=555555&logoColor=white">
+<h3><a href="https://github.com/Alisama20/flickernoise">flickernoise</a></h3>
+<img alt="" src="https://img.shields.io/static/v1?label=&message=python&color=3776AB&style=for-the-badge&logo=python&labelColor=555555&logoColor=white">
 <br><br>
-<b>Methods:</b> Spectral analysis, McWhorter model fitting<br>
-<b>Physics:</b> MOSFET flicker noise, oxide traps<br>
-<b>Tools:</b> Python, NumPy, SciPy, HP 35670A
+<b>Methods:</b> Maximum likelihood fits of spectra, simulation of the device<br>
+<b>Physics:</b> 1/f noise of transistors, oxide traps<br>
+<b>Tools:</b> Python, NumPy, SciPy, PyPI
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/Alisama20/MOSFET-1f-Noise-Characterization"><img alt="MOSFET-1f-Noise-Characterization" src="https://raw.githubusercontent.com/Alisama20/MOSFET-1f-Noise-Characterization/master/figures/spectra.png" width="100%"></a>
+<a href="https://github.com/Alisama20/flickernoise"><img alt="The current with one, ten and a thousand traps, and their spectra" src="https://raw.githubusercontent.com/Alisama20/flickernoise/main/docs/images/one_trap.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-MOSFET 1/f noise measured with a spectrum analyzer; oxide trap density from the McWhorter model.
+Python library that goes from the noise of a transistor to the defects of its oxide, with errors that can be trusted. For short transistors it uses opentcad.
 </td>
 </tr>
 </table>
