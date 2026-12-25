@@ -185,6 +185,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/magmats">magmats: magnetic materials</a><br>
 <a href="https://github.com/Alisama20/surfgrowth">surfgrowth: surfaces that grow with noise</a><br>
 <a href="https://github.com/Alisama20/gametheorykit">gametheorykit: game theory</a><br>
+<a href="https://github.com/Alisama20/annealkit">annealkit: optimisation of any problem</a><br>
 <a href="https://github.com/Alisama20/netdyn">netdyn: dynamics on networks</a><br>
 <a href="https://github.com/Alisama20/verletnbody">verletnbody: molecular dynamics and gravity</a><br>
 <a href="https://github.com/Alisama20/threebodykit">threebodykit: orbits of the three-body problem</a>
@@ -370,6 +371,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 - [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for surfaces that grow with noise: roughness, critical exponents, and fits to images of thin films.
 - [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
 - [gametheorykit](https://github.com/Alisama20/gametheorykit): Python library for game theory: equilibria, what real people do and how to change it, games in turns, fair shares, and evolution.
+- [annealkit](https://github.com/Alisama20/annealkit): Python library that minimises any cost that you can write, with simulated annealing. It also sees the travelling salesman as a piece of matter, with its specific heat and a theory.
 - [netdyn](https://github.com/Alisama20/netdyn): Python library with PyTorch for epidemics, neurons, opinions, ecosystems and power grids on networks. It also finds the links of a network from its signals.
 
 </details>
