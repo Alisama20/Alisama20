@@ -368,10 +368,10 @@ Python library for quantum transport: transmission, currents, noise and charge o
 - [magmats](https://github.com/Alisama20/magmats): Python library for magnetic materials: Curie temperature, magnetization and magnetic cooling from the exchange between atoms.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
 - [Path-Integral-Monte-Carlo](https://github.com/Alisama20/Path-Integral-Monte-Carlo): Lattice path integral Monte Carlo: oscillators and double-well instantons.
-- [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for rough surfaces: grow them atom by atom, draw them at random, and find where they touch, how much a seal leaks and how rough a thicker film will be.
+- [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for rough surfaces: grow them atom by atom, draw them at random, and find where they touch, if they stick, how much a seal leaks and how rough a thicker film will be.
 - [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
 - [gametheorykit](https://github.com/Alisama20/gametheorykit): Python library for game theory: equilibria, what real people do and how to change it, games in turns, fair shares, and evolution.
-- [annealkit](https://github.com/Alisama20/annealkit): Python library that minimises any cost that you can write, with simulated annealing: tours, routes of vehicles, plans of a workshop and which experiments to do. It also sees the travelling salesman as a piece of matter, with its specific heat and a theory.
+- [annealkit](https://github.com/Alisama20/annealkit): Python library that minimises any cost that you can write, with simulated annealing: tours, routes of vehicles, plans of a workshop, how to cut plates and which experiments to do. It also sees the travelling salesman as a piece of matter, with its specific heat and a theory.
 - [netdyn](https://github.com/Alisama20/netdyn): Python library with PyTorch for epidemics, neurons, opinions, ecosystems and power grids on networks. It also finds the links of a network from its signals.
 
 </details>
