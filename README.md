@@ -183,7 +183,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 </td>
 <td valign="top">
 <a href="https://github.com/Alisama20/magmats">magmats: magnetic materials</a><br>
-<a href="https://github.com/Alisama20/surfgrowth">surfgrowth: surfaces that grow with noise</a><br>
+<a href="https://github.com/Alisama20/surfgrowth">surfgrowth: rough surfaces and where they touch</a><br>
 <a href="https://github.com/Alisama20/gametheorykit">gametheorykit: game theory</a><br>
 <a href="https://github.com/Alisama20/annealkit">annealkit: optimisation of any problem</a><br>
 <a href="https://github.com/Alisama20/netdyn">netdyn: dynamics on networks</a><br>
@@ -368,10 +368,10 @@ Python library for quantum transport: transmission, currents, noise and charge o
 - [magmats](https://github.com/Alisama20/magmats): Python library for magnetic materials: Curie temperature, magnetization and magnetic cooling from the exchange between atoms.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
 - [Path-Integral-Monte-Carlo](https://github.com/Alisama20/Path-Integral-Monte-Carlo): Lattice path integral Monte Carlo: oscillators and double-well instantons.
-- [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for surfaces that grow with noise: roughness, critical exponents, and fits to images of thin films.
+- [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for rough surfaces: grow them atom by atom, draw them at random, and find where they touch and how rough a thicker film will be.
 - [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
 - [gametheorykit](https://github.com/Alisama20/gametheorykit): Python library for game theory: equilibria, what real people do and how to change it, games in turns, fair shares, and evolution.
-- [annealkit](https://github.com/Alisama20/annealkit): Python library that minimises any cost that you can write, with simulated annealing. It also sees the travelling salesman as a piece of matter, with its specific heat and a theory.
+- [annealkit](https://github.com/Alisama20/annealkit): Python library that minimises any cost that you can write, with simulated annealing: tours, routes of vehicles, jobs and factories. It also sees the travelling salesman as a piece of matter, with its specific heat and a theory.
 - [netdyn](https://github.com/Alisama20/netdyn): Python library with PyTorch for epidemics, neurons, opinions, ecosystems and power grids on networks. It also finds the links of a network from its signals.
 
 </details>
