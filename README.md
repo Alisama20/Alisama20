@@ -185,7 +185,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/magmats">magmats: magnetic materials</a><br>
 <a href="https://github.com/Alisama20/surfgrowth">surfgrowth: rough surfaces, contacts and seals</a><br>
 <a href="https://github.com/Alisama20/gametheorykit">gametheorykit: game theory</a><br>
-<a href="https://github.com/Alisama20/annealkit">annealkit: optimisation of any problem</a><br>
+<a href="https://github.com/Alisama20/annealkit">annealkit: optimisation in general</a><br>
 <a href="https://github.com/Alisama20/netdyn">netdyn: dynamics on networks</a><br>
 <a href="https://github.com/Alisama20/verletnbody">verletnbody: molecular dynamics and gravity</a><br>
 <a href="https://github.com/Alisama20/threebodykit">threebodykit: orbits of the three-body problem</a>
@@ -371,7 +371,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 - [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for rough surfaces: grow them atom by atom, draw them at random, and find where they touch, if they stick, how a tyre brakes on them, how much a seal leaks and how rough a thicker film will be.
 - [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
 - [gametheorykit](https://github.com/Alisama20/gametheorykit): Python library for game theory: equilibria, what real people do and how to change it, games in turns, fair shares, and evolution.
-- [annealkit](https://github.com/Alisama20/annealkit): Python library that minimises any cost that you can write, with simulated annealing: tours, routes of vehicles, plans of a workshop, how to cut plates, which experiments to do and the pulses of a radar. It also sees the travelling salesman as a piece of matter, with its specific heat and a theory.
+- [annealkit](https://github.com/Alisama20/annealkit): Python library for optimisation in general. It minimises any function or simulator with numbers, whole numbers, options and limits, and it is ready for tours, routes of vehicles, plans of a workshop, how to cut plates, which experiments to do and the pulses of a radar. It also sees the travelling salesman as a piece of matter, with its specific heat and a theory.
 - [netdyn](https://github.com/Alisama20/netdyn): Python library with PyTorch for epidemics, neurons, opinions, ecosystems and power grids on networks. It also finds the links of a network from its signals.
 
 </details>
