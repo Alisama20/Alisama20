@@ -187,7 +187,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/gametheorykit">gametheorykit: game theory</a><br>
 <a href="https://github.com/Alisama20/annealkit">annealkit: optimisation in general</a><br>
 <a href="https://github.com/Alisama20/netdyn">netdyn: dynamics on networks</a><br>
-<a href="https://github.com/Alisama20/verletnbody">verletnbody: molecular dynamics and gravity</a><br>
+<a href="https://github.com/Alisama20/verletnbody">verletnbody: molecular dynamics, molten salts and gravity</a><br>
 <a href="https://github.com/Alisama20/threebodykit">threebodykit: orbits of the three-body problem</a>
 </td>
 </tr>
@@ -363,7 +363,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 <summary>More projects</summary>
 
 - [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for quantum scattering and tunnelling in one dimension.
-- [verletnbody](https://github.com/Alisama20/verletnbody): Python library for molecular dynamics and gravity with symplectic integrators.
+- [verletnbody](https://github.com/Alisama20/verletnbody): Python library for molecular dynamics and gravity with symplectic integrators: liquids, electric charges, molten salts and planets.
 - [threebodykit](https://github.com/Alisama20/threebodykit): Python library for the three-body problem: Lagrange points, periodic orbits and invariant manifolds.
 - [magmats](https://github.com/Alisama20/magmats): Python library for magnetic materials: Curie temperature, magnetization and magnetic cooling from the exchange between atoms.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
