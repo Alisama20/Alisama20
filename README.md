@@ -363,7 +363,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 <summary>More projects</summary>
 
 - [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for quantum scattering and tunnelling in one dimension.
-- [nbodynamics](https://github.com/Alisama20/nbodynamics): Python library that moves many particles, from water and molten salts to planets and galaxies, with symplectic integrators.
+- [nbodynamics](https://github.com/Alisama20/nbodynamics): Python library that moves many particles, from water and molten salts to planets and galaxies, with symplectic integrators, and finds where a liquid boils with Monte Carlo.
 - [threebodykit](https://github.com/Alisama20/threebodykit): Python library for the three-body problem: Lagrange points, periodic orbits and invariant manifolds.
 - [magmats](https://github.com/Alisama20/magmats): Python library for magnetic materials: critical temperature, magnetization, permanent magnets with rare earths and their coercive field, spirals, skyrmions, dipoles, quantum effects and magnetic cooling from the exchange between atoms.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
