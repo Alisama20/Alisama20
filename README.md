@@ -327,15 +327,15 @@ Ferroelectric RAM cell with Landau-Khalatnikov dynamics (HfO2): hysteresis, writ
 <h3><a href="https://github.com/Alisama20/flickernoise">flickernoise</a></h3>
 <img alt="" src="https://img.shields.io/static/v1?label=&message=python&color=3776AB&style=for-the-badge&logo=python&labelColor=555555&logoColor=white">
 <br><br>
-<b>Methods:</b> Maximum likelihood fits of spectra, simulation of the device<br>
-<b>Physics:</b> 1/f noise of transistors, oxide traps<br>
-<b>Tools:</b> Python, NumPy, SciPy, PyPI
+<b>Methods:</b> Maximum likelihood fits, hidden Markov chains with coloured noise, simulation of the device<br>
+<b>Physics:</b> 1/f noise of transistors, single traps of the oxide<br>
+<b>Tools:</b> Python, NumPy, SciPy, Numba, PyPI
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/Alisama20/flickernoise"><img alt="The current with one, ten and a thousand traps, and their spectra" src="https://raw.githubusercontent.com/Alisama20/flickernoise/main/docs/images/one_trap.png" width="100%"></a>
+<a href="https://github.com/Alisama20/flickernoise"><img alt="The current of a transistor of 28 nm with its jumps, and its spectra before and after the radiation" src="https://raw.githubusercontent.com/Alisama20/flickernoise/main/docs/images/jumps.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Python library that goes from the noise of a transistor to the defects of its oxide, with errors that can be trusted. For short transistors it uses opentcad.
+Python library that goes from the noise of a transistor to the defects of its oxide, with errors that can be trusted. In a small transistor it finds each defect one by one.
 </td>
 </tr>
 </table>
