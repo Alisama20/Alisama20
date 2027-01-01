@@ -188,7 +188,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/annealkit">annealkit: optimisation in general</a><br>
 <a href="https://github.com/Alisama20/netdyn">netdyn: dynamics on networks</a><br>
 <a href="https://github.com/Alisama20/nbodynamics">nbodynamics: from molecules to galaxies</a><br>
-<a href="https://github.com/Alisama20/threebodykit">threebodykit: orbits of the three-body problem</a>
+<a href="https://github.com/Alisama20/threebodykit">threebodykit: flights to the Moon, and orbits that stay there</a>
 </td>
 </tr>
 </table>
@@ -364,7 +364,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 
 - [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for atoms in laser pulses, and for quantum scattering and tunnelling.
 - [nbodynamics](https://github.com/Alisama20/nbodynamics): Python library that moves many particles, from water and molten salts to planets and galaxies, with symplectic integrators, and finds where a liquid boils with Monte Carlo.
-- [threebodykit](https://github.com/Alisama20/threebodykit): Python library for the three-body problem: Lagrange points, periodic orbits and invariant manifolds.
+- [threebodykit](https://github.com/Alisama20/threebodykit): Python library for orbits with the real Earth, Moon and Sun, compared with Artemis I, Artemis II and CAPSTONE. Periodic orbits and the fuel to stay in them.
 - [magmats](https://github.com/Alisama20/magmats): Python library for magnetic materials: critical temperature, magnetization, permanent magnets with rare earths and their coercive field, spirals, skyrmions, dipoles, quantum effects and magnetic cooling from the exchange between atoms.
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
 - [Path-Integral-Monte-Carlo](https://github.com/Alisama20/Path-Integral-Monte-Carlo): Lattice path integral Monte Carlo: oscillators and double-well instantons.
