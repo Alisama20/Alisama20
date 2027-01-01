@@ -177,7 +177,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/opentcad">opentcad: transistors and semiconductor devices</a><br>
 <a href="https://github.com/Alisama20/flickernoise">flickernoise: noise of transistors</a><br>
 <a href="https://github.com/Alisama20/FRAM-Ferroelectric-Memory-Simulation">FRAM ferroelectric memory</a><br>
-<a href="https://github.com/Alisama20/quansport">quansport: quantum transport</a><br>
+<a href="https://github.com/Alisama20/quansport">quansport: tunnel diodes and quantum transport</a><br>
 <a href="https://github.com/Alisama20/Path-Integral-Monte-Carlo">Path integral Monte Carlo</a><br>
 <a href="https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons">Diffusion Monte Carlo bosons</a>
 </td>
@@ -347,14 +347,14 @@ Python library that goes from the noise of a transistor to the defects of its ox
 <img alt="" src="https://img.shields.io/static/v1?label=&message=python&color=3776AB&style=for-the-badge&logo=python&labelColor=555555&logoColor=white">
 <br><br>
 <b>Methods:</b> Green's functions, adaptive integrals<br>
-<b>Physics:</b> Ballistic transport, graphene, quantum Hall effect<br>
-<b>Tools:</b> Python, NumPy, SciPy
+<b>Physics:</b> Tunnel diodes, phonons, graphene, quantum Hall effect<br>
+<b>Tools:</b> Python, Numba, SciPy
 </td>
 <td width="42%" valign="middle" align="center">
 <a href="https://github.com/Alisama20/quansport"><img alt="Electrons that gather in branches after a narrow gap" src="https://raw.githubusercontent.com/Alisama20/quansport/main/docs/images/branched_flow.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Python library for quantum transport: transmission, currents, noise and charge of barriers, molecules, diodes, two-dimensional gases and graphene.
+Python library for quantum transport. Tunnel diodes for terahertz oscillators from their layers, compared with ten measured ones. Also molecules, two-dimensional gases and graphene.
 </td>
 </tr>
 </table>
