@@ -170,7 +170,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/fdtdpml">fdtdpml: electromagnetic waves with absorbing layers</a><br>
 <a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz: Poisson, Helmholtz and Schrodinger equations</a><br>
 <a href="https://github.com/Alisama20/Collisionless-Plasma-Vlasov-Maxwell">Vlasov-Maxwell plasma</a><br>
-<a href="https://github.com/Alisama20/qcranknicolson">qcranknicolson: quantum scattering and tunnelling</a><br>
+<a href="https://github.com/Alisama20/qcranknicolson">qcranknicolson: atoms in laser pulses</a><br>
 <a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: Schrodinger and Gross-Pitaevskii solver</a>
 </td>
 <td valign="top">
@@ -362,7 +362,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 <details>
 <summary>More projects</summary>
 
-- [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for quantum scattering and tunnelling in one dimension.
+- [qcranknicolson](https://github.com/Alisama20/qcranknicolson): Python library for atoms in laser pulses, and for quantum scattering and tunnelling.
 - [nbodynamics](https://github.com/Alisama20/nbodynamics): Python library that moves many particles, from water and molten salts to planets and galaxies, with symplectic integrators, and finds where a liquid boils with Monte Carlo.
 - [threebodykit](https://github.com/Alisama20/threebodykit): Python library for the three-body problem: Lagrange points, periodic orbits and invariant manifolds.
 - [magmats](https://github.com/Alisama20/magmats): Python library for magnetic materials: critical temperature, magnetization, permanent magnets with rare earths and their coercive field, spirals, skyrmions, dipoles, quantum effects and magnetic cooling from the exchange between atoms.
