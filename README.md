@@ -168,7 +168,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://alisama20.github.io/#tfm">MSc thesis: time-domain electromagnetics</a><br>
 <a href="https://github.com/Alisama20/MoM-electromagnetic-scattering">Method of Moments scattering</a><br>
 <a href="https://github.com/Alisama20/fdtdpml">fdtdpml: electromagnetic waves with absorbing layers</a><br>
-<a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz: Poisson, Helmholtz and Schrodinger equations</a><br>
+<a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz: heat inside batteries, Helmholtz equation</a><br>
 <a href="https://github.com/Alisama20/Collisionless-Plasma-Vlasov-Maxwell">Vlasov-Maxwell plasma</a><br>
 <a href="https://github.com/Alisama20/qcranknicolson">qcranknicolson: atoms in laser pulses</a><br>
 <a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: superfluids and the Schrodinger equation</a>
@@ -270,15 +270,15 @@ Python library that simulates transistors and other semiconductor devices in two
 <h3><a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz</a></h3>
 <img alt="" src="https://img.shields.io/static/v1?label=&message=python&color=3776AB&style=for-the-badge&logo=python&labelColor=555555&logoColor=white">
 <br><br>
-<b>Methods:</b> Chebyshev spectral-Galerkin, direct solver by diagonalisation<br>
-<b>Physics:</b> Poisson and Helmholtz equations, reaction and diffusion, acoustics<br>
+<b>Methods:</b> spectral-Galerkin, inverse problems, direct solver by diagonalisation<br>
+<b>Physics:</b> heat in batteries and pipes, Poisson and Helmholtz equations, acoustics<br>
 <b>Tools:</b> Python, NumPy, SciPy
 </td>
 <td width="42%" valign="middle" align="center">
-<a href="https://github.com/Alisama20/chebhelmholtz"><img alt="Three drops of a reacting substance grow into a labyrinth" src="https://raw.githubusercontent.com/Alisama20/chebhelmholtz/main/docs/images/patterns.gif" width="100%"></a>
+<a href="https://github.com/Alisama20/chebhelmholtz"><img alt="Temperature of the core of a battery in four tests, measured and found from the surface" src="https://raw.githubusercontent.com/Alisama20/chebhelmholtz/main/docs/images/battery_core.png" width="100%"></a>
 </td>
 <td width="27%" valign="top">
-Spectral solver for the Poisson, Helmholtz and Schrodinger equations in boxes, discs and cylinders, with errors down to 1e-14.
+The temperature inside a battery from a thermometer on its surface, within 0.1 to 0.3 °C in four published tests. Also the Poisson, Helmholtz and Schrodinger equations, with errors down to 1e-14.
 </td>
 </tr>
 </table>
