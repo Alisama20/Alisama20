@@ -171,7 +171,7 @@ Eigenmode expansion solver for photonics. I benchmark it against commercial EME 
 <a href="https://github.com/Alisama20/chebhelmholtz">chebhelmholtz: Poisson, Helmholtz and Schrodinger equations</a><br>
 <a href="https://github.com/Alisama20/Collisionless-Plasma-Vlasov-Maxwell">Vlasov-Maxwell plasma</a><br>
 <a href="https://github.com/Alisama20/qcranknicolson">qcranknicolson: atoms in laser pulses</a><br>
-<a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: Schrodinger and Gross-Pitaevskii solver</a>
+<a href="https://github.com/Alisama20/qfsplitstep">qfsplitstep: superfluids and the Schrodinger equation</a>
 </td>
 <td valign="top">
 <a href="https://github.com/Alisama20/opentcad">opentcad: transistors and semiconductor devices</a><br>
@@ -369,7 +369,7 @@ Python library for quantum transport: transmission, currents, noise and charge o
 - [Diffusion-Monte-Carlo-for-harmonic-bosons](https://github.com/Alisama20/Diffusion-Monte-Carlo-for-harmonic-bosons): Diffusion Monte Carlo for interacting bosons in a harmonic trap.
 - [Path-Integral-Monte-Carlo](https://github.com/Alisama20/Path-Integral-Monte-Carlo): Lattice path integral Monte Carlo: oscillators and double-well instantons.
 - [surfgrowth](https://github.com/Alisama20/surfgrowth): Python library for rough surfaces: grow them atom by atom, draw them at random, and find where they touch, if they stick, how a tyre brakes on them, how much a seal leaks and how rough a thicker film will be.
-- [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D.
+- [qfsplitstep](https://github.com/Alisama20/qfsplitstep): Python library for the Schrodinger and Gross-Pitaevskii equations in 1D, 2D and 3D. It finds the vortices of condensates that turn and follows them, with real atoms.
 - [gametheorykit](https://github.com/Alisama20/gametheorykit): Python library for game theory: equilibria, what real people do and how to change it, games in turns, fair shares, and evolution.
 - [annealkit](https://github.com/Alisama20/annealkit): Python library for optimisation in general. It minimises any function or slow simulator with numbers, whole numbers, options and limits, finds the best compromises between several costs, and it is ready for tours, routes of vehicles, plans of a workshop, how to cut plates, which experiments to do and the pulses of a radar. It also sees the travelling salesman as a piece of matter, with its specific heat and a theory.
 - [netdyn](https://github.com/Alisama20/netdyn): Python library with PyTorch for epidemics, neurons, opinions, ecosystems and power grids on networks. It also finds the links of a network from its signals.
